@@ -1,0 +1,9 @@
+name: Example-MC-Addon
+version: '${version}'
+# Make sure to replace this if you are using a different package + main class name
+main: com.example.exampleaddon.ExampleAddon
+api-version: '26.3'
+load: POSTWORLD
+# Feel free to replace this!
+authors: [ gamingto12 ]
+website: https://gamingto12.me
